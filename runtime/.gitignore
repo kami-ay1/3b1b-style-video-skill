@@ -1,0 +1,13 @@
+# Python
+__pycache__/
+*.pyc
+.venv/
+
+# 构建中间文件（每一期的 build/ 目录：裁剪后的旁白 wav、时间轴、渲染缓存等）
+episodes/*/build/
+
+# 直接用 manim 命令渲染时落在项目根目录的产物
+media/
+
+# 日志
+*.log

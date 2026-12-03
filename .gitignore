@@ -1,0 +1,8 @@
+# Python
+__pycache__/
+*.pyc
+.venv/
+
+# 本地测试时建出来的视频项目
+_e2e/
+my-videos/
